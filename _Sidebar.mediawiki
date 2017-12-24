@@ -1,8 +1,8 @@
 =Yorozuya Documentation=
 # [[Build|Build instructions]]
-# [[Configuration|Configuration]]
+# [[Settings|Main settings]]
 # Addons
-## [[Addons: StoneHP|Display settings for stone hp]]
+## [[Addons: StoneHP|Adjustment of stone hp display settings]]
 ## [[Addons: ExchangeLoot|Auto-exchange loot for currency]]
 ## [[Addons: NameLoot|Replace name loot]]
 ## [[Addons: DropRangeLoot|Adjustment radius of drop loot]]
