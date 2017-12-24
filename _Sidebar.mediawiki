@@ -8,3 +8,4 @@
 ## [[Addons: DropRangeLoot|Adjustment radius of drop loot]]
 ## [[Addons: EnchantChances|Adjustment enchant chances for item]]
 ## [[Addons: Advert|Setting up periodic ads]]
+# [[NewAddon|Create new addon instructions]]
