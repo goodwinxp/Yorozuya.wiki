@@ -7,5 +7,5 @@
 ## [[Addons: NameLoot|Replace name loot]]
 ## [[Addons: DropRangeLoot|Adjustment radius of drop loot]]
 ## [[Addons: EnchantChances|Adjustment enchant chances for item]]
-## [[Addons: Advert|Setting up periodic ads]]
+## [[Addons: Advert|Settings periodic ads]]
 # [[NewAddon|Create new addon instructions]]
