@@ -1,1 +1,10 @@
 =Yorozuya Documentation=
+# [[Build|Build instructions]]
+# [[Configuration|Configuration]]
+# Addons
+## [[Addons: StoneHP|Display settings for stone hp]]
+## [[Addons: ExchangeLoot|Auto-exchange loot for currency]]
+## [[Addons: NameLoot|Replace name loot]]
+## [[Addons: DropRangeLoot|Adjustment radius of drop loot]]
+## [[Addons: EnchantChances|Adjustment enchant chances for item]]
+## [[Addons: Advert|Setting up periodic ads]]
