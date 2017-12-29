@@ -4,6 +4,9 @@
 **addon.chat_log**<br>
 Назначение:<br>
 Логирование чатов<br>
+Примечание:<br>
+Ротация логов - 24 часа<br>
+Ротация по кол-ву файлов - 30<br>
 
 Пример строчки лога(сообщение в ЛС):<br>
 `[29.12.2017 12:41:01.124'549"1][Chat channel: far][Player ip:192.168.1.2][Player race:2][Player serial:10;Player name:7][Recipients:7][Message:test private message]`
