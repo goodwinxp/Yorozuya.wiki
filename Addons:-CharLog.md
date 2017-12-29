@@ -23,17 +23,3 @@
 | map| boolean | включает логирование белого чата |
 | map| boolean | включает логирование белого чата |
 
-          "folder": "./YorozuyaGS/Logs/Chat/",
-          "circle": true,
-          "far": true,
-          "party": true,
-          "race": true,
-          "race_boss_cry": true,
-          "guild": true,
-          "map": true,
-          "race_boss": true,
-          "guild_est_sen": true,
-          "multi_far": true,
-          "re_resentation": true,
-          "all": true,
-          "trade": true
