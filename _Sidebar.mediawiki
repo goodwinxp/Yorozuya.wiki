@@ -11,5 +11,5 @@
 ## [[Addons: CharLog|Settings logging chat]]
 ## [[Addons: MauEx|Settings alter exp in MAU]]
 ## [[Addons: PvpPotion|New effect for potion]]
-## [[Addons: BonusStart|Bonus start]]
+## [[Addons: BonusStart|Bonus for new player]]
 # [[NewAddon|Create new addon instructions]]
