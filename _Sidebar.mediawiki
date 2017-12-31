@@ -11,4 +11,5 @@
 ## [[Addons: MauEx|Settings alter exp in MAU]]
 ## [[Addons: PvpPotion|New effect for potion]]
 ## [[Addons: BonusStart|Bonus for new player]]
+## [[Addons: DefFormula|Formula for calculating protection]]
 # [[NewAddon|Create new addon instructions]]
