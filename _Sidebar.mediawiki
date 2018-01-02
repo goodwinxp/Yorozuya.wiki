@@ -1,5 +1,4 @@
 =Yorozuya Documentation=
-# [[Build|Build instructions]]
 # Addons
 ## [[Addons: StoneHP|Adjustment of stone hp display settings]]
 ## [[Addons: ExchangeLoot|Auto-exchange loot for currency]]
