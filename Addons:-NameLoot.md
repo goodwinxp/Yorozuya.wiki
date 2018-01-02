@@ -1,12 +1,12 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.replace_loot_name**<br>
-Назначение:<br>
-Производит подмену лута, актуально если не хочется чтобы игроки "фильтровали" лут<br>
+Description:<br>
+Performs a substitution of the loot name on specified item<br>
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
+| activated | boolean | Activated module |
 | only_pitboss | boolean | включает режим в котором подмена лута производиться только если он упал с питбосса |
-| replace_item| string | ГМ код предмета на который подменяется лут. Например: iyyyy24 |
+| replace_item| string | GM code item предмета on which the loot is substituted. i.e.: iyyyy24 |
