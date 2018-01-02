@@ -10,5 +10,5 @@ List offset and value [placed here](https://github.com/goodwinxp/Yorozuya/blob/m
 
 | Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | Activated module |
+| activated | boolean | Activate module |
 | min_lv | integer | Minimal player level from which health will be displayed |
