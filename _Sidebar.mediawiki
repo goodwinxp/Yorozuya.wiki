@@ -6,7 +6,7 @@
 ## [[Addons: DropRangeLoot|Adjustment radius of drop loot]]
 ## [[Addons: EnchantChances|Adjustment enchant chances for item]]
 ## [[Addons: Advert|Settings periodic ads]]
-## [[Addons: CharLog|Settings logging chat]]
+## [[Addons: ChatLog|Settings logging chat]]
 ## [[Addons: MauEx|Settings alter exp in MAU]]
 ## [[Addons: PvpPotion|New effect for potion]]
 ## [[Addons: BonusStart|Bonus for new player]]
