@@ -1,14 +1,14 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**<Folder with ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.stone_hp**<br>
-Назначение:<br>
-Включает отображение здоровья чипов<br>
-Примечание:<br>
-Для работоспособности модуля, необходимо так же пропатчить клиент.<br>
-Список оффсетов и значений находиться [здесь](https://github.com/goodwinxp/Yorozuya/blob/master/patch%20list%20for%20client.txt)<br>
+Description:<br>
+Enabled viewing HP Stone for all players<br>
+Note:<br>
+For the module to work it is also necessary to patch the client.<br>
+List offset and value [placed here](https://github.com/goodwinxp/Yorozuya/blob/master/patch%20list%20for%20client.txt)<br>
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| min_lv | integer | минимальный уровень с которого будет отображено здоровье|
+| activated | boolean | Activated module |
+| min_lv | integer | Minimal player level from which health will be displayed |
