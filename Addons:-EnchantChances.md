@@ -1,29 +1,29 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\enchant.json** - создастся автоматически при первом запуске<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\enchant.json** - is created automatically the first time you start up<br>
+Name module in configuration:<br>
 **addon.enchant_chance**<br>
-Назначение:<br>
-Регулирование шанса заточки предметов<br>
+Description:<br>
+Regulation chance to enchant items<br>
 
-Настройки в global.json
+Settings in global.json
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| path_to_enchant_config | string | путь до файла с шансами заточки |
+| activated | boolean | Activate module |
+| path_to_enchant_config | string | path to file with chances |
 
-Настройки в enchant.json
+Settings in enchant.json
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| item_save | array | набор записей регулирующих шанс удачной заточки |
-| item_destroy | array | набор записей регулирующих шанс сгорания предмета |
-| gem_destroy | array | набор записей регулирующих шанс сгорания заточки |
+| item_save | array | Set of records regulating the chance of successful enchant item |
+| item_destroy | array | Set of records regulating the chance of destroy item |
+| gem_destroy | array | Set of records regulating the chance of destroy enchant |
 
-Аттрибуты записи
+Records attributes
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| item_grade | integer | грейд предмета |
-| chances | array | шансы при попытки заточки на [1, 2, ... 7] |
+| item_grade | integer | Grade item |
+| chances | array | Chances of attempting to enchant [1, 2, ... 7] |
