@@ -1,19 +1,19 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.advert**<br>
-Назначение:<br>
-Рассылка периодических сообщений игрокам<br>
+Description:<br>
+Sending periodic messages to players<br>
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| records | array | набор записей |
+| activated | boolean | Activate module |
+| records | array | Set of records with message |
 
-Атрибуты записи
+Records attributes
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| delay | integer | интервал с которым игроки будут получать сообщение из этой записи. Время указывается в секундах |
-| hide_for_premium | boolean | cкрывать ли сообщение для премиум аккаунтов |
-| message | string | само сообщение |
+| delay | integer | Interval with which players will receive a message from this record. Time is specified in seconds |
+| hide_for_premium | boolean | Hide message for premium accounts |
+| message | string | Message to be sent |
