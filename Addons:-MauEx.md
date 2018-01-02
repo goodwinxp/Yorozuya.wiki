@@ -1,11 +1,11 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.mau_exp**<br>
-Назначение:<br>
-Включает получение опыта в MAU<br>
+Description:<br>
+Enables reception of experience in MAU<br>
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| mau_exp_coeff | float | коэффициент на который будет умножаться базовый опыт, если игрок в MAU |
+| activated | boolean | Activate module |
+| mau_exp_coeff | float | Сoefficient by which the basic experience will be multiplied if the player in MAU |
