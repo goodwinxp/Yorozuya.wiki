@@ -1,25 +1,25 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.pvp_potion**<br>
-Назначение:<br>
-Начисление валюты при использовании банок<br>
-Настройка модуля:<br>
-Настройка типа валюты и кол-во зачисляемой валюты, за 1 единицу, регулируется через скрипты<br>
-Создаём новый эффект для банок, тип валюты указывается в поле m_nTempEffectType, а кол-во в поле m_fTempValue[0]. После чего вешаем этот эффект на банку.
+Description:<br>
+Currency accrual when using potion<br>
+Remark for settings:<br>
+Setting the type of currency and the number of currencies to be credited for 1 unit is regulated through scripts <br>
+Create a new effect for the potion currency type is specified in the m_nTempEffectType field and the number in the m_fTempValue[0] field. Then we hang this effect on the potion.
 
-| Тип валюты | Значение |
+| Type money | Value |
 | - | - |
-| расовая валюта | 182 |
-| платина | 183 |
-| ОС | 184 |
-| Пвп очки | 185 |
-| Очки обработки | 186 |
-| Очки охоты | 187 |
-| Золотые очки | 188 |
+| Dalants  | 182 |
+| Gold | 183 |
+| OC | 184 |
+| Pvp point | 185 |
+| Processing point | 186 |
+| Hunter point | 187 |
+| Gold point | 188 |
 
-Основные настройки
+Main settings
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
+| activated | boolean | Activate module |
