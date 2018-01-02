@@ -1,12 +1,13 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.defence_formula**<br>
-Назначение:<br>
-Вводит новую формулу расчёта дефа. Так же позволяет регулировать коэффициенты для стихий<br>
+Description:<br>
+Introduces a new formula for calculating the protection, taking into account the enchant.<br>
+Also allows you to adjust the coefficients for the elements<br>
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| base_resist_coeff | float | Коэффициент для базовой стихии. Дефолт: 0.1 |
-| support_resist_coeff | float | Коэффициент для побочной стихии. Дефолт: 0.9  |
+| activated | boolean | Activate module |
+| base_resist_coeff | float | Coefficient for base element. Default: 0.1 |
+| support_resist_coeff | float | Coefficient for secondary element. Default: 0.9  |
