@@ -32,5 +32,5 @@ Main settings
 
 | Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | Activated module |
+| activated | boolean | Activate module |
 | exchange_all | boolean | Enabled mode when any raised loot will be exchanged for the currency specified in the script  |
