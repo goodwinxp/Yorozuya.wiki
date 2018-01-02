@@ -1,36 +1,36 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.loot_exchange**<br>
-Назначение:<br>
-Автообмен лута на валюту<br>
-Настройка модуля:<br>
-Настройка типа валюты и кол-во зачисляемой валюты, за 1 единицу, регулируется через скрипты<br>
-Тип валюты указывать в поле m_nMoney
+Description:<br>
+Autoexchange loot for currency<br>
+Remark for settings:<br>
+Setting the type of currency and the number of currency to be credited, for 1 unit, is regulated through scripts <br>
+Type the currency in the field m_nMoney
 
-| Тип валюты | Значение |
+| Type money | Value |
 | - | - |
-| расовая валюта | 16 |
-| платина | 17 |
-| ОС | 18 |
-| Пвп очки | 19 |
-| Очки обработки | 20 |
-| Очки охоты | 21 |
-| Золотые очки | 22 |
+| Dalants | 16 |
+| Gold | 17 |
+| OC | 18 |
+| Pvp points | 19 |
+| Processing point | 20 |
+| Hunter point | 21 |
+| Gold point | 22 |
 
-Кол-во валюты указывать в поле
+Specify the number of currencies in the field
 
-| Тип валюты | Имя поля |
+| Type money | Name field |
 | - | - |
-| для расовой валюты и платины | m_nStdPrice |
-| для расовой ОС и Пвп очков | m_nStdPoint |
-| для расовой очков обработки | m_nProcPoint |
-| для расовой очков охоты | m_nKillPoint |
-| для расовой золотых очков | m_nGoldPoint |
+| Dalants or gold | m_nStdPrice |
+| OC and pvp point | m_nStdPoint |
+| Processing point | m_nProcPoint |
+| Hunter point | m_nKillPoint |
+| Gold point | m_nGoldPoint |
 
-Основные настройки
+Main settings
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| exchange_all | boolean | включает режим когда любой поднимаемый лут будет обменян на валюту указанную в скрипте  |
+| activated | boolean | Activated module |
+| exchange_all | boolean | Enabled mode when any raised loot will be exchanged for the currency specified in the script  |
