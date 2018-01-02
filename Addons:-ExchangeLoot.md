@@ -12,7 +12,7 @@ Type the currency in the field m_nMoney
 | - | - |
 | Dalants | 16 |
 | Gold | 17 |
-| OC | 18 |
+| PC | 18 |
 | Pvp point | 19 |
 | Processing point | 20 |
 | Hunter point | 21 |
