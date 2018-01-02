@@ -12,7 +12,7 @@ Create a new effect for the potion currency type is specified in the m_nTempEffe
 | - | - |
 | Dalants  | 182 |
 | Gold | 183 |
-| OC | 184 |
+| PC | 184 |
 | Pvp point | 185 |
 | Processing point | 186 |
 | Hunter point | 187 |
