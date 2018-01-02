@@ -3,7 +3,7 @@ Settings are on the path:<br>
 Name module in configuration:<br>
 **addon.chat_log**<br>
 Description:<br>
-Логирование чатов<br>
+Chat logging<br>
 Note:<br>
 Rotaion log - 24 hour<br>
 Rotation by count files in folder - 30<br>
