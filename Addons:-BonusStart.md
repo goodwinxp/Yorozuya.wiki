@@ -1,13 +1,13 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.bonus_start**<br>
-Назначение:<br>
-Регулирует стартовый уровень, а так же начальное кол-во расовой валюты и платины<br>
+Description:<br>
+Regulates the starting level, as well as the initial number of dalants and gold<br>
 
 | Атрибут | Тип значения | Описание |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| start_lvl | integer | стартовый уровень персонажа |
-| start_dalant | integer | стартовое кол-во расовой валюты |
-| start_gold | integer | стартовое кол-во платины |
+| activated | boolean | Activate module |
+| start_lvl | integer | Starting player level |
+| start_dalant | integer | Starting amount of dalant |
+| start_gold | integer | Starting amount of gold |
