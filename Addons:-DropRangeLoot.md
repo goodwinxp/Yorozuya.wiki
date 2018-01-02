@@ -1,12 +1,12 @@
-Настройки находятся по пути:<br>
-**<папка с ZoneServerUD_x64.exe>\YorozuyaGS\global.json**<br>
-Имя модуля в конфигурации:<br>
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
 **addon.radius_drop_loot**<br>
-Назначение:<br>
-Регулирование радиуса разброса лута падающего с мобов<br>
+Description:<br>
+Adjusting drop range for falling loot from the mobs<br>
 
-| Атрибут | Тип значения | Описание |
+| Attribute | Type value | Description |
 | - | - | - |
-| activated | boolean | отвечает за активацию функционала модуля |
-| only_pitboss | boolean | включает режим при котором радиус регулируется только для лута с питбоссов |
-| range | integer | радиус разброса |
+| activated | boolean | Activate module |
+| only_pitboss | boolean | Enables mode in which drop range is adjustable only for loot is made only if it fell from the pitboss |
+| range | integer | Drop range|
