@@ -12,7 +12,7 @@ Type the currency in the field m_nMoney
 | - | - |
 | Dalants | 16 |
 | Gold | 17 |
-| PC | 18 |
+| Point contribution | 18 |
 | Pvp point | 19 |
 | Processing point | 20 |
 | Hunter point | 21 |
@@ -23,7 +23,7 @@ Specify the number of currencies in the field
 | Type money | Name field |
 | - | - |
 | Dalants or gold | m_nStdPrice |
-| OC and pvp point | m_nStdPoint |
+| Point contribution and pvp point | m_nStdPoint |
 | Processing point | m_nProcPoint |
 | Hunter point | m_nKillPoint |
 | Gold point | m_nGoldPoint |
