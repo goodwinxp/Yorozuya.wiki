@@ -11,4 +11,5 @@
 ## [[Addons: PvpPotion|New effect for potion]]
 ## [[Addons: BonusStart|Bonus for new player]]
 ## [[Addons: DefFormula|Formula for calculating protection]]
+## [[Addons: AccFormula|Formula for calculating accuracy]]
 # [[NewAddon|How to create new addon]]
